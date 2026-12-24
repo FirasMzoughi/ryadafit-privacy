@@ -6,59 +6,89 @@
 <title>RyadaFit Privacy Policy</title>
 <style>
   body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:0 auto;padding:24px 16px 64px;line-height:1.6;color:#111;background:#fff}
-  h1{font-size:1.8rem} h2{margin-top:2rem;font-size:1.2rem} a{color:#3a7d00}
+  h1{font-size:1.8rem} h2{margin-top:2rem;font-size:1.2rem} h3{margin-top:1.4rem;font-size:1rem} li{margin-bottom:.5rem} a{color:#3a7d00}
   @media (prefers-color-scheme:dark){body{background:#0b0b0b;color:#eee} a{color:#b3ff3b}}
 </style>
 </head>
 <body>
 <h1>RyadaFit Privacy Policy</h1>
-<p>Last updated: 14 December 2026 · See also our <a href="terms.html">Terms of Use</a>.</p>
-<p>RyadaFit ("the app") is an AI-powered fitness coaching app operated by Firas Dev Studio ("we"). This policy explains what data the app collects, why, and your choices. Contact: <a href="mailto:firasmzoughi2001@gmail.com">firasmzoughi2001@gmail.com</a>.</p>
+<p>Last updated: 24 December 2026 · See also our <a href="terms.html">Terms of Use</a>. · <a href="#ar" lang="ar">العربية</a></p>
+<p>RyadaFit ("the app") is an AI-powered fitness coaching app operated by Launchly Tech ("we"). This policy explains what data the app uses, why, who processes it, and how you can delete it. Contact: <a href="mailto:firasmzoughi2001@gmail.com">firasmzoughi2001@gmail.com</a>.</p>
+<p>Parts marked <strong>(1.2.0)</strong> describe features that arrive with version 1.2.0 of the app.</p>
 
 <h2>1. Data we collect</h2>
 <ul>
   <li><strong>Account data:</strong> your email address and password (stored hashed by our authentication provider), or your Google / Apple account identifier and email if you sign in with those.</li>
-  <li><strong>Profile and fitness data you enter:</strong> name, age, sex, height, weight, goals, sports, training schedule, workouts, sets, reps, weights, body measurements, food entries and progress entries.</li>
-  <li><strong>Photos:</strong> a profile picture, only if you choose one from your gallery or camera.</li>
-  <li><strong>Voice and files:</strong> voice messages you record and PDF files or images you attach in the AI coach chat or the plan builder, only when you use those features. Voice recordings are sent to the AI as audio; they are not transcribed on your device and we do not keep the recordings after the reply.</li>
-  <li><strong>AI coach messages:</strong> the messages you send to the coach and its replies.</li>
-  <li><strong>Purchases:</strong> none. RyadaFit is free, with no subscription and no in-app purchases, so we do not collect payment data.</li>
+  <li><strong>Profile and training data you enter:</strong> name, age, sex, height, weight, sports, level, goal, training schedule, food preference, your plans, workouts, sets, reps, weights, personal records, streaks and bodyweight log.</li>
+  <li><strong>Profile picture:</strong> only if you choose one from your gallery or camera. It is stored at a web address that anyone who has the exact address can open.</li>
+  <li><strong>AI coach messages:</strong> the messages you send to the coach and its replies, so you can see your history. If you report a reply, we keep the report and the text you reported.</li>
+  <li><strong>Voice and files:</strong> voice messages you record and PDF files or images you attach in the AI coach chat or the plan builder, only when you use those features. They are sent to the AI to answer you, and we do not keep them after the reply.</li>
+  <li><strong>Runs (1.2.0):</strong> the distance, time and calories of the runs you record. See "Location" below.</li>
+  <li><strong>Shared weeks and challenges, optional (1.2.0):</strong> if you share your training week, we store its name, the workouts, exercises, sets and reps, and the name you sign it with. Any signed-in user who has the code can see it until you stop sharing it. In a challenge, the other members see the nickname you choose for it and your score.</li>
+  <li><strong>Notifications, optional (1.2.0):</strong> if you allow them, we keep an identifier of this installation of the app, your language, your time zone and your reminder time, so we can tell you about your challenges or remind you after a long break. This is deleted when you switch notifications off, sign out or delete your account.</li>
+  <li><strong>Error reports (1.2.0):</strong> when something in the app breaks, it sends us the kind of error, where in the code it happened, the app version and your phone's system version, linked to your account. Emails, links and quoted text are removed first. We use these reports only to fix the app and delete them after 90 days.</li>
   <li><strong>Usage counters:</strong> how many AI plans and coach messages you used each day, to apply fair-use limits.</li>
-  <li><strong>Health data (optional):</strong> if you turn on Apple Health or Health Connect sync, the activity data you allow.</li>
+  <li><strong>Purchases:</strong> none. RyadaFit is free, with no subscription and no in-app purchases, so we do not collect payment data.</li>
 </ul>
 
-<h2>2. How we use it</h2>
-<p>To create your account, build and adapt your training plans, log and show your progress, power the AI coach, and keep the service secure. We do not sell your data and we do not use it for advertising.</p>
-
-<h2>3. Who processes it</h2>
+<h2>2. Data that stays on your phone</h2>
 <ul>
-  <li><strong>Supabase</strong> hosts our database, authentication and file storage.</li>
-  <li><strong>Google / Apple</strong> provide sign-in when you choose it.</li>
-  <li><strong>AI providers:</strong> your coach messages, voice messages, attached files and the profile details needed for a plan are sent through our server to OpenRouter, which routes them to an AI model (currently Google Gemini or Anthropic Claude) to generate replies and plans.</li>
+  <li><strong>Location (1.2.0):</strong> when you start a run, the app uses your phone's precise location to measure how far and how fast you go, also when the screen is off or you use another app, until you finish the run. A notification is visible the whole time. Your positions and your route are not saved and are never sent to us.</li>
+  <li><strong>Camera for counting repetitions, optional (1.2.0):</strong> only when you turn it on during a workout. The picture is analysed on your phone to find where your joints are. It is not recorded, not saved and not sent. The part that finds the joints is Google ML Kit, which sends Google technical data about how it runs (device and app information, an identifier of this installation, speed and errors), but no pictures and nothing it found in them.</li>
+  <li><strong>Steps and heart rate, optional (1.2.0):</strong> if you connect Apple Health or Health Connect, the app reads your steps, heart rate and the workouts of your watch or band. Steps and heart rate are only shown on your phone. A watch workout is saved in your account (type, date, duration, distance and calories) only when you tap Add. Runs and workouts you finish in the app are written to Apple Health or Health Connect.</li>
+  <li><strong>Prayer times, optional (1.2.0):</strong> if you plan your training around prayer, the times are calculated on your phone from its location or from the city you choose. That place stays on your phone.</li>
 </ul>
-<p>These providers process data on our behalf under their own terms and privacy policies.</p>
+<p>We do not use health data for advertising, and we do not sell it or share it with anyone for their own purposes.</p>
 
-<h2>4. Security</h2>
-<p>Data is sent over encrypted connections (HTTPS) and stored with row-level access controls so each user can read only their own data. No system is perfectly secure.</p>
+<h2>3. How we use it</h2>
+<p>To create your account, build and adapt your training plans, log and show your progress, power the AI coach, run the challenges you join, fix errors, and keep the service secure. We do not sell your data and we do not use it for advertising.</p>
 
-<h2 id="delete-account">5. Account and data deletion (RyadaFit)</h2>
-<p>We keep your data while your account exists. <strong>To delete your account and all associated data, open the app and go to Profile → Delete account.</strong> This deletes your account, profile, workouts, progress, coach messages and profile photo immediately. If you can no longer open the app, email <a href="mailto:firasmzoughi2001@gmail.com?subject=RyadaFit%20account%20deletion">firasmzoughi2001@gmail.com</a> from the address you registered with and we delete it within 30 days. Backups may persist for a short additional period.</p>
+<h2>4. Who processes it</h2>
+<ul>
+  <li><strong>Supabase</strong> hosts our database, authentication and file storage, on servers in Switzerland.</li>
+  <li><strong>Google / Apple</strong> provide sign-in when you choose it.</li>
+  <li><strong>Google Firebase Cloud Messaging</strong>, and Apple's notification service on an iPhone, deliver notifications if you allow them (1.2.0).</li>
+  <li><strong>Google ML Kit</strong> finds your joints on your phone when you count with the camera (1.2.0, see section 2).</li>
+  <li><strong>AI providers:</strong> when you use the coach or the plan builder, our server sends what is needed for the answer to OpenRouter, which passes it to an AI model (currently Anthropic Claude for text, images and PDF files, and Google Gemini for voice messages and plans). For the coach this is your message and attachments, your name, sport, level and goal, a summary of your recent training, including runs and watch workouts you added, and your recent messages. For a plan it is your request and the profile details it needs. Steps, heart rate and location are never sent. We only allow AI providers that state they do not store this data beyond handling the request or train their models on it.</li>
+  <li><strong>YouTube and Wikipedia:</strong> when you tap to watch an exercise, YouTube opens with the name of the exercise. Version 1.1.4 and earlier look up exercise pictures on Wikipedia by exercise name. No account data is sent.</li>
+</ul>
+<p>These providers process data under their own terms and privacy policies. Some of them are outside your country, for example in the United States.</p>
 
-<h2>6. Your rights</h2>
-<p>You can access, correct, export or delete your data by contacting us. Depending on where you live (for example the EU/UK under GDPR) you may also have the right to object to or restrict processing and to complain to your data-protection authority.</p>
+<h2>5. Security</h2>
+<p>Data is sent over encrypted connections (HTTPS) and stored with row-level access controls, so each user can read only their own data and what others choose to share with them. No system is perfectly secure.</p>
 
-<h2>7. Children</h2>
+<h2 id="delete-account">6. Account and data deletion (RyadaFit)</h2>
+<p>We keep your data while your account exists. <strong>To delete your account and all associated data, open the app and go to Profile → Settings → Delete account</strong> (in version 1.1.4 and earlier: Profile → Delete account). This immediately deletes your account, profile, plans, workouts, runs, records, bodyweight log, coach messages, profile picture, shared weeks, your place in challenges, error reports and notification identifiers. A challenge you created stays for its other members, without any link to you.</p>
+<p>If you can no longer open the app, email <a href="mailto:firasmzoughi2001@gmail.com?subject=RyadaFit%20account%20deletion">firasmzoughi2001@gmail.com</a> from the address you registered with and we delete it within 30 days. Backups may persist for a short additional period. Data written to Apple Health or Health Connect stays there until you delete it in those apps.</p>
+
+<h2>7. Your rights and choices</h2>
+<p>You can access, correct, export or delete your data by contacting us, and edit or delete most of it in the app. You can withdraw the location, camera, health and notification permissions at any time in your phone's settings. Depending on where you live (for example the EU/UK under GDPR) you may also have the right to object to or restrict processing and to complain to your data-protection authority.</p>
+
+<h2>8. Children</h2>
 <p>RyadaFit is not directed to children under 13 and we do not knowingly collect their data. If you believe a child has given us data, contact us and we will delete it.</p>
 
-<h2>8. Medical disclaimer</h2>
-<p>RyadaFit provides general fitness guidance and is not a medical service. Consult a doctor before starting a new exercise programme.</p>
+<h2>9. Medical disclaimer</h2>
+<p>RyadaFit provides general fitness guidance and is not a medical service. AI answers can be wrong. Consult a doctor before starting a new exercise programme.</p>
 
-<h2>9. Changes</h2>
+<h2>10. Changes</h2>
 <p>We may update this policy; the date above will change and significant changes will be noted in the app.</p>
 
-<h2>العربية (ملخص)</h2>
+<h2 id="ar" dir="rtl" lang="ar">العربية (ملخص)</h2>
 <div dir="rtl" lang="ar">
-<p>يجمع تطبيق RyadaFit بياناتك التي تدخلها (البريد الإلكتروني، الملف الشخصي، التمارين والتقدم، رسائل المدرب الذكي، وصورة الملف الشخصي اختيارياً) لإنشاء حسابك وبناء خططك وعرض تقدمك. تُخزَّن البيانات لدى Supabase وتُرسل رسائل المدرب إلى مزوّد ذكاء اصطناعي لتوليد الردود. لا نبيع بياناتك ولا نستخدمها للإعلانات. التطبيق مجاني بلا اشتراك ولا مشتريات داخلية، فلا نجمع أي بيانات دفع. لحذف حسابك وبياناتك افتح التطبيق ثم الملف الشخصي ← حذف الحساب، أو راسلنا على firasmzoughi2001@gmail.com وسنحذفها خلال 30 يوماً. التطبيق ليس خدمة طبية.</p>
+<p>تشغّل Launchly Tech تطبيق RyadaFit. ما عليه علامة <strong>(1.2.0)</strong> يأتي مع النسخة 1.2.0.</p>
+<ul>
+  <li><strong>ما نحفظه في حسابك:</strong> البريد الإلكتروني، والملف الشخصي، والخطط والتمارين والتقدم، ورسائل المدرب الذكي، وصورة الملف الشخصي إن اخترتها، ومسافة الجري ومدته وسعراته (1.2.0).</li>
+  <li><strong>الموقع (1.2.0):</strong> يُستعمل على هاتفك أثناء الجري فقط لحساب المسافة والسرعة، حتى والشاشة مطفأة، إلى أن تنهي الجري. لا نحفظ أماكنك ولا مسارك، ولا تُرسل إلينا.</li>
+  <li><strong>الكاميرا لعدّ التكرارات (1.2.0، اختيارية):</strong> تُحلَّل الصورة على هاتفك، ولا تُسجَّل ولا تُحفظ ولا تُرسل. ترسل أداة Google ML Kit إلى Google بيانات تقنية عن عملها، دون صور.</li>
+  <li><strong>الخطوات ونبض القلب (1.2.0، اختياري):</strong> تُقرأ من Apple Health أو Health Connect وتُعرض على هاتفك فقط. لا يُحفظ تمرين الساعة في حسابك إلا إذا ضغطت «إضافة».</li>
+  <li><strong>أوقات الصلاة (1.2.0، اختيارية):</strong> تُحسب على هاتفك، ويبقى مكانك عليه.</li>
+  <li><strong>المشاركة والتحديات (1.2.0، اختيارية):</strong> من يملك رمز أسبوعك يرى اسمه وتمارينه والاسم الذي وقّعت به. ويرى أعضاء التحدي اسمك المستعار ونتيجتك.</li>
+  <li><strong>الإشعارات (1.2.0، اختيارية):</strong> نحفظ رقم تثبيت التطبيق ولغتك ومنطقتك الزمنية ووقت التذكير، ونحذفها عند إيقاف الإشعارات أو الخروج من الحساب.</li>
+  <li><strong>تقارير الأخطاء (1.2.0):</strong> نستعملها لإصلاح التطبيق فقط، ونحذفها بعد 90 يومًا.</li>
+  <li><strong>الذكاء الاصطناعي:</strong> تُرسل رسائلك ومرفقاتك وملخص تدريبك عبر خادمنا إلى OpenRouter، ثم إلى Anthropic Claude أو Google Gemini للرد عليك. لا تُرسل الخطوات ولا نبض القلب ولا الموقع. ولا نسمح إلا لمزوّدين يصرّحون بأنهم لا يحتفظون بهذه البيانات بعد الرد ولا يدرّبون نماذجهم عليها.</li>
+</ul>
+<p>تُخزَّن البيانات لدى Supabase على خوادم في سويسرا. لا نبيع بياناتك ولا نستخدمها للإعلانات. التطبيق مجاني بلا اشتراك ولا مشتريات داخلية، فلا نجمع أي بيانات دفع.</p>
+<p>لحذف حسابك وبياناتك: الملف الشخصي ← الإعدادات ← حذف الحساب (في 1.1.4 وما قبلها: الملف الشخصي ← حذف الحساب)، أو راسلنا على <a href="mailto:firasmzoughi2001@gmail.com">firasmzoughi2001@gmail.com</a> وسنحذفها خلال 30 يومًا. التطبيق ليس خدمة طبية.</p>
 </div>
 </body>
 </html>
